@@ -11,7 +11,6 @@ An intelligent web-based application designed to monitor student academic perfor
     <strong>💻 GitHub Repository</strong>
   </a>
 </p>
-
 ---
 
 ## 📌 Project Overview
